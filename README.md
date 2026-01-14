@@ -1,2 +1,1 @@
-![fibonacci](https://github.com/user-attachments/assets/e4ec8937-5d67-4a45-b622-a02528c7c0f3)
-
+![fibonacci-counting](https://github.com/user-attachments/assets/422f5f3a-9014-4bed-a827-1832e0bc6ee5)
